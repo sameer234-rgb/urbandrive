@@ -1,0 +1,14 @@
+{
+  "name": "urbandrive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UrbanDrive — Full-Stack Luxury Travel & Fleet Booking Platform (SE-WT 26ECSC207)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server install && npm --prefix client install && npm --prefix client run build && npm --prefix server run build",
+    "start": "node server/dist/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,132 @@
+<svg viewBox="0 0 1120 620" width="1120" height="620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="refArr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="620" fill="#ffffff"/>
+  <text x="560" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">UrbanDrive — Relational Schema Diagram (Elmasri &amp; Navathe Format)</text>
+
+  <!-- 1. DRIVERS -->
+  <text x="45" y="68" font-size="12.5" font-weight="bold" fill="#000000">DRIVERS</text>
+  <g transform="translate(45,76)">
+    <rect x="0" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="50" y="18" text-anchor="middle" font-size="11" font-weight="bold" text-decoration="underline">driver_id</text>
+    <rect x="100" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="147" y="18" text-anchor="middle" font-size="11">name</text>
+    <rect x="195" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="245" y="18" text-anchor="middle" font-size="11">phone</text>
+    <rect x="295" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="342" y="18" text-anchor="middle" font-size="11">email</text>
+    <rect x="390" y="0" width="130" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="455" y="18" text-anchor="middle" font-size="11">experience_years</text>
+    <rect x="520" y="0" width="75" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="557" y="18" text-anchor="middle" font-size="11">bio</text>
+    <rect x="595" y="0" width="125" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="657" y="18" text-anchor="middle" font-size="11">password_hash</text>
+  </g>
+
+  <!-- 2. VEHICLES -->
+  <text x="45" y="148" font-size="12.5" font-weight="bold" fill="#000000">VEHICLES</text>
+  <g transform="translate(45,156)">
+    <rect x="0" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="47" y="18" text-anchor="middle" font-size="10.5" font-weight="bold" text-decoration="underline">vehicle_id</text>
+    <rect x="95" y="0" width="90" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="140" y="18" text-anchor="middle" font-size="10.5">driver_id (FK)</text>
+    <rect x="185" y="0" width="85" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="227" y="18" text-anchor="middle" font-size="10.5">name</text>
+    <rect x="270" y="0" width="85" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="312" y="18" text-anchor="middle" font-size="10.5">category</text>
+    <rect x="355" y="0" width="75" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="392" y="18" text-anchor="middle" font-size="10.5">capacity</text>
+    <rect x="430" y="0" width="135" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="497" y="18" text-anchor="middle" font-size="10.5">non_ac_rate_per_km</text>
+    <rect x="565" y="0" width="115" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="622" y="18" text-anchor="middle" font-size="10.5">ac_rate_per_km</text>
+    <rect x="680" y="0" width="160" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="760" y="18" text-anchor="middle" font-size="10.5">additional_charges_per_day</text>
+    <rect x="840" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="890" y="18" text-anchor="middle" font-size="10.5">transmission</text>
+    <rect x="940" y="0" width="70" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="975" y="18" text-anchor="middle" font-size="10.5">fuel</text>
+  </g>
+
+  <!-- FK arrow: VEHICLES.driver_id -> DRIVERS.driver_id -->
+  <path d="M 185,156 L 185,126 L 95,126 L 95,104" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#refArr)"/>
+
+  <!-- 3. VEHICLE_IMAGES -->
+  <text x="45" y="238" font-size="12.5" font-weight="bold" fill="#000000">VEHICLE_IMAGES</text>
+  <g transform="translate(45,246)">
+    <rect x="0" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="50" y="18" text-anchor="middle" font-size="11" font-weight="bold" text-decoration="underline">image_id</text>
+    <rect x="100" y="0" width="110" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="155" y="18" text-anchor="middle" font-size="11">vehicle_id (FK)</text>
+    <rect x="210" y="0" width="120" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="270" y="18" text-anchor="middle" font-size="11">image_url</text>
+    <rect x="330" y="0" width="105" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="382" y="18" text-anchor="middle" font-size="11">sort_order</text>
+  </g>
+  <path d="M 200,246 L 200,206 L 92,206 L 92,184" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#refArr)"/>
+
+  <!-- 4. VEHICLE_FEATURES -->
+  <text x="45" y="328" font-size="12.5" font-weight="bold" fill="#000000">VEHICLE_FEATURES</text>
+  <g transform="translate(45,336)">
+    <rect x="0" y="0" width="105" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="52" y="18" text-anchor="middle" font-size="11" font-weight="bold" text-decoration="underline">feature_id</text>
+    <rect x="105" y="0" width="115" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="162" y="18" text-anchor="middle" font-size="11">vehicle_id (FK)</text>
+    <rect x="220" y="0" width="140" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="290" y="18" text-anchor="middle" font-size="11">feature_name</text>
+  </g>
+  <path d="M 207,336 L 207,298 L 28,298 L 28,170 L 45,170" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#refArr)"/>
+
+  <!-- 5. BOOKINGS (Row 1 & Row 2 continuation cleanly laid out) -->
+  <text x="45" y="418" font-size="12.5" font-weight="bold" fill="#000000">BOOKINGS</text>
+  <g transform="translate(45,426)">
+    <rect x="0" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="47" y="18" text-anchor="middle" font-size="10.5" font-weight="bold" text-decoration="underline">booking_id</text>
+    <rect x="95" y="0" width="105" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="147" y="18" text-anchor="middle" font-size="10.5">vehicle_id (FK)</text>
+    <rect x="200" y="0" width="115" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="257" y="18" text-anchor="middle" font-size="10.5">customer_name</text>
+    <rect x="315" y="0" width="115" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="372" y="18" text-anchor="middle" font-size="10.5">customer_phone</text>
+    <rect x="430" y="0" width="115" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="487" y="18" text-anchor="middle" font-size="10.5">customer_email</text>
+    <rect x="545" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="592" y="18" text-anchor="middle" font-size="10.5">pickup_date</text>
+    <rect x="640" y="0" width="60" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="670" y="18" text-anchor="middle" font-size="10.5">days</text>
+    <rect x="700" y="0" width="85" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="742" y="18" text-anchor="middle" font-size="10.5">passengers</text>
+    <rect x="785" y="0" width="90" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="830" y="18" text-anchor="middle" font-size="10.5">approx_km</text>
+    <rect x="875" y="0" width="75" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="912" y="18" text-anchor="middle" font-size="10.5">ac_type</text>
+  </g>
+  <g transform="translate(45,462)">
+    <rect x="0" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="50" y="18" text-anchor="middle" font-size="10.5">rate_per_km</text>
+    <rect x="100" y="0" width="125" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="162" y="18" text-anchor="middle" font-size="10.5">additional_charges</text>
+    <rect x="225" y="0" width="105" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="277" y="18" text-anchor="middle" font-size="10.5">total_amount</text>
+    <rect x="330" y="0" width="100" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="380" y="18" text-anchor="middle" font-size="10.5">price_option</text>
+    <rect x="430" y="0" width="120" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="490" y="18" text-anchor="middle" font-size="10.5">negotiable_offer</text>
+    <rect x="550" y="0" width="75" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="587" y="18" text-anchor="middle" font-size="10.5">status</text>
+    <rect x="625" y="0" width="95" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="672" y="18" text-anchor="middle" font-size="10.5">expires_at</text>
+    <rect x="720" y="0" width="105" height="28" fill="#e5e7eb" stroke="#000000" stroke-width="1.3"/>
+    <text x="772" y="18" text-anchor="middle" font-size="10.5">responded_at</text>
+  </g>
+  <path d="M 192,426 L 192,390 L 14,390 L 14,162 L 45,162" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#refArr)"/>
+
+  <!-- Referential Integrity Note -->
+  <rect x="45" y="520" width="965" height="68" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="60" y="542" font-size="11" font-weight="bold">Schema &amp; Referential Integrity Notes:</text>
+  <text x="60" y="560" font-size="10.5">• Underlined attributes denote Primary Keys (PK); (FK) denotes Foreign Keys referencing parent Primary Keys (arrows).</text>
+  <text x="60" y="577" font-size="10.5">• VEHICLES.driver_id → DRIVERS.driver_id (ON DELETE RESTRICT) | BOOKINGS.vehicle_id → VEHICLES.vehicle_id (ON DELETE RESTRICT) | IMAGES/FEATURES (ON DELETE CASCADE)</text>
+</svg>

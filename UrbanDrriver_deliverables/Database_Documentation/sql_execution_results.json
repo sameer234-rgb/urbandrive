@@ -1,0 +1,1028 @@
+[
+  {
+    "num": 1,
+    "question": "Q1: List all vehicles with their capacity, Non-AC rate/km, AC rate/km, and daily additional charges.",
+    "sql": "SELECT vehicle_id, name, category, capacity, non_ac_rate_per_km, ac_rate_per_km, additional_charges_per_day\nFROM vehicles;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "category",
+      "capacity",
+      "non_ac_rate_per_km",
+      "ac_rate_per_km",
+      "additional_charges_per_day"
+    ],
+    "rows": [
+      [
+        "vehicle1",
+        "Sri Sai Travels",
+        "FAMILY TRIP",
+        6,
+        18,
+        19,
+        350
+      ],
+      [
+        "vehicle2",
+        "Group Travel",
+        "GROUP TRAVEL",
+        13,
+        22,
+        25,
+        500
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        "FAMILY TRAVEL",
+        4,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle4",
+        "Family Premium",
+        "FAMILY TRAVEL",
+        4,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        "GROUP TRAVEL",
+        12,
+        20,
+        24,
+        500
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        "FAMILY TRAVEL",
+        5,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle1-sedan",
+        "Toyota Etios Sedan",
+        "EXECUTIVE TRAVEL",
+        4,
+        18,
+        19,
+        300
+      ],
+      [
+        "vehicle1-traveller",
+        "Force Tempo Traveller",
+        "GROUP TRAVEL",
+        13,
+        22,
+        25,
+        500
+      ],
+      [
+        "vehicle5-cruiser",
+        "Force Trax Cruiser",
+        "GROUP CRUISER",
+        12,
+        20,
+        23,
+        500
+      ],
+      [
+        "vehicle5-sedan",
+        "Toyota Etios Sedan",
+        "FAMILY SEDAN",
+        4,
+        18,
+        19,
+        300
+      ]
+    ]
+  },
+  {
+    "num": 2,
+    "question": "Q2: List all distinct vehicle categories offered across the UrbanDrive fleet.",
+    "sql": "SELECT DISTINCT category\nFROM vehicles;",
+    "columns": [
+      "category"
+    ],
+    "rows": [
+      [
+        "FAMILY TRIP"
+      ],
+      [
+        "GROUP TRAVEL"
+      ],
+      [
+        "FAMILY TRAVEL"
+      ],
+      [
+        "EXECUTIVE TRAVEL"
+      ],
+      [
+        "GROUP CRUISER"
+      ],
+      [
+        "FAMILY SEDAN"
+      ]
+    ]
+  },
+  {
+    "num": 3,
+    "question": "Q3: Display all registered drivers with phone numbers, experience, and email.",
+    "sql": "SELECT driver_id, name, phone, experience_years, email\nFROM drivers;",
+    "columns": [
+      "driver_id",
+      "name",
+      "phone",
+      "experience_years",
+      "email"
+    ],
+    "rows": [
+      [
+        "drv-1",
+        "Kiran Menasinakai",
+        "+919742488119",
+        8,
+        "kiran@urbandrive.local"
+      ],
+      [
+        "drv-2",
+        "Krishna M Gollar",
+        "+917975742340",
+        10,
+        "krishna@urbandrive.local"
+      ],
+      [
+        "drv-3",
+        "Manjunath",
+        "+919743384151",
+        6,
+        "manjunath@urbandrive.local"
+      ],
+      [
+        "drv-4",
+        "Sannappa",
+        "+919148251883",
+        9,
+        "sannappa@urbandrive.local"
+      ],
+      [
+        "drv-5",
+        "Amrut Mathapati",
+        "+917411241589",
+        7,
+        "amrut@urbandrive.local"
+      ],
+      [
+        "drv-6",
+        "Malatesh",
+        "+918050973863",
+        12,
+        "malatesh@urbandrive.local"
+      ],
+      [
+        "drv-7",
+        "Sagar B Hosamani",
+        "+918722773931",
+        12,
+        "sagar@urbandrive.local"
+      ],
+      [
+        "drv-8",
+        "Kishan Pawar",
+        "+918722773932",
+        12,
+        "kishan@urbandrive.local"
+      ]
+    ]
+  },
+  {
+    "num": 4,
+    "question": "Q4: Find all vehicles whose AC rate is between 19 and 23 rupees per km.",
+    "sql": "SELECT vehicle_id, name, capacity, non_ac_rate_per_km, ac_rate_per_km\nFROM vehicles\nWHERE ac_rate_per_km BETWEEN 19 AND 23;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "capacity",
+      "non_ac_rate_per_km",
+      "ac_rate_per_km"
+    ],
+    "rows": [
+      [
+        "vehicle1",
+        "Sri Sai Travels",
+        6,
+        18,
+        19
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        4,
+        18,
+        19
+      ],
+      [
+        "vehicle4",
+        "Family Premium",
+        4,
+        18,
+        19
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        5,
+        18,
+        19
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        4,
+        18,
+        19
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        4,
+        18,
+        19
+      ],
+      [
+        "vehicle1-sedan",
+        "Toyota Etios Sedan",
+        4,
+        18,
+        19
+      ],
+      [
+        "vehicle5-cruiser",
+        "Force Trax Cruiser",
+        12,
+        20,
+        23
+      ],
+      [
+        "vehicle5-sedan",
+        "Toyota Etios Sedan",
+        4,
+        18,
+        19
+      ]
+    ]
+  },
+  {
+    "num": 5,
+    "question": "Q5: Find all vehicles visible directly on the main homepage grid (hide_from_home_grid = 0).",
+    "sql": "SELECT vehicle_id, name, category, capacity, ac_rate_per_km\nFROM vehicles\nWHERE hide_from_home_grid = 0;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "category",
+      "capacity",
+      "ac_rate_per_km"
+    ],
+    "rows": [
+      [
+        "vehicle1",
+        "Sri Sai Travels",
+        "FAMILY TRIP",
+        6,
+        19
+      ],
+      [
+        "vehicle2",
+        "Group Travel",
+        "GROUP TRAVEL",
+        13,
+        25
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle4",
+        "Family Premium",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        "GROUP TRAVEL",
+        12,
+        24
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        "FAMILY TRAVEL",
+        5,
+        19
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ]
+    ]
+  },
+  {
+    "num": 6,
+    "question": "Q6: Find all bookings using the 'negotiable' price option or starting with customer name 'A' or 'M'.",
+    "sql": "SELECT booking_id, customer_name, vehicle_id, approx_km, total_amount, price_option, negotiable_offer, status\nFROM bookings\nWHERE price_option = 'negotiable' OR customer_name LIKE 'A%' OR customer_name LIKE 'M%';",
+    "columns": [
+      "booking_id",
+      "customer_name",
+      "vehicle_id",
+      "approx_km",
+      "total_amount",
+      "price_option",
+      "negotiable_offer",
+      "status"
+    ],
+    "rows": [
+      [
+        "UD-1001",
+        "Mahesh Kalaburgi",
+        "vehicle1",
+        120,
+        2980,
+        "accept",
+        null,
+        "accepted"
+      ],
+      [
+        "UD-1002",
+        "Ananya Patil",
+        "vehicle2",
+        200,
+        6000,
+        "negotiable",
+        5500,
+        "accepted"
+      ],
+      [
+        "UD-1004",
+        "Aarav Joshi",
+        "vehicle1-sedan",
+        100,
+        2100,
+        "negotiable",
+        1800,
+        "rejected"
+      ]
+    ]
+  },
+  {
+    "num": 7,
+    "question": "Q7: List all vehicles ordered by AC rate per km (highest to lowest), then by name.",
+    "sql": "SELECT vehicle_id, name, category, capacity, ac_rate_per_km\nFROM vehicles\nORDER BY ac_rate_per_km DESC, name ASC;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "category",
+      "capacity",
+      "ac_rate_per_km"
+    ],
+    "rows": [
+      [
+        "vehicle1-traveller",
+        "Force Tempo Traveller",
+        "GROUP TRAVEL",
+        13,
+        25
+      ],
+      [
+        "vehicle2",
+        "Group Travel",
+        "GROUP TRAVEL",
+        13,
+        25
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        "GROUP TRAVEL",
+        12,
+        24
+      ],
+      [
+        "vehicle5-cruiser",
+        "Force Trax Cruiser",
+        "GROUP CRUISER",
+        12,
+        23
+      ],
+      [
+        "vehicle4",
+        "Family Premium",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle1",
+        "Sri Sai Travels",
+        "FAMILY TRIP",
+        6,
+        19
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        "FAMILY TRAVEL",
+        5,
+        19
+      ],
+      [
+        "vehicle1-sedan",
+        "Toyota Etios Sedan",
+        "EXECUTIVE TRAVEL",
+        4,
+        19
+      ],
+      [
+        "vehicle5-sedan",
+        "Toyota Etios Sedan",
+        "FAMILY SEDAN",
+        4,
+        19
+      ]
+    ]
+  },
+  {
+    "num": 8,
+    "question": "Q8: List all drivers ordered by driving experience (most experienced first).",
+    "sql": "SELECT driver_id, name, experience_years, phone\nFROM drivers\nORDER BY experience_years DESC, name ASC;",
+    "columns": [
+      "driver_id",
+      "name",
+      "experience_years",
+      "phone"
+    ],
+    "rows": [
+      [
+        "drv-8",
+        "Kishan Pawar",
+        12,
+        "+918722773932"
+      ],
+      [
+        "drv-6",
+        "Malatesh",
+        12,
+        "+918050973863"
+      ],
+      [
+        "drv-7",
+        "Sagar B Hosamani",
+        12,
+        "+918722773931"
+      ],
+      [
+        "drv-2",
+        "Krishna M Gollar",
+        10,
+        "+917975742340"
+      ],
+      [
+        "drv-4",
+        "Sannappa",
+        9,
+        "+919148251883"
+      ],
+      [
+        "drv-1",
+        "Kiran Menasinakai",
+        8,
+        "+919742488119"
+      ],
+      [
+        "drv-5",
+        "Amrut Mathapati",
+        7,
+        "+917411241589"
+      ],
+      [
+        "drv-3",
+        "Manjunath",
+        6,
+        "+919743384151"
+      ]
+    ]
+  },
+  {
+    "num": 9,
+    "question": "Q9: Calculate total vehicle count, min/max/avg AC per-km rate across all 12 vehicles.",
+    "sql": "SELECT COUNT(*) AS total_vehicles,\n       MIN(ac_rate_per_km) AS min_ac_rate,\n       MAX(ac_rate_per_km) AS max_ac_rate,\n       ROUND(AVG(ac_rate_per_km), 2) AS avg_ac_rate\nFROM vehicles;",
+    "columns": [
+      "total_vehicles",
+      "min_ac_rate",
+      "max_ac_rate",
+      "avg_ac_rate"
+    ],
+    "rows": [
+      [
+        12,
+        19,
+        25,
+        20.75
+      ]
+    ]
+  },
+  {
+    "num": 10,
+    "question": "Q10: Calculate total estimated revenue across all 'accepted' bookings.",
+    "sql": "SELECT SUM(total_amount) AS accepted_revenue,\n       SUM(approx_km) AS total_accepted_km\nFROM bookings\nWHERE status = 'accepted';",
+    "columns": [
+      "accepted_revenue",
+      "total_accepted_km"
+    ],
+    "rows": [
+      [
+        8980,
+        320
+      ]
+    ]
+  },
+  {
+    "num": 11,
+    "question": "Q11: Count bookings that were automatically rejected due to the 2-day (48-hour) expiry rule.",
+    "sql": "SELECT COUNT(*) AS auto_rejected_count\nFROM bookings\nWHERE status = 'auto-rejected';",
+    "columns": [
+      "auto_rejected_count"
+    ],
+    "rows": [
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "num": 12,
+    "question": "Q12: Count vehicles and compute average Non-AC and AC per-km rates per category.",
+    "sql": "SELECT category,\n       COUNT(*) AS vehicle_count,\n       ROUND(AVG(non_ac_rate_per_km), 2) AS avg_non_ac,\n       ROUND(AVG(ac_rate_per_km), 2) AS avg_ac\nFROM vehicles\nGROUP BY category;",
+    "columns": [
+      "category",
+      "vehicle_count",
+      "avg_non_ac",
+      "avg_ac"
+    ],
+    "rows": [
+      [
+        "EXECUTIVE TRAVEL",
+        1,
+        18.0,
+        19.0
+      ],
+      [
+        "FAMILY SEDAN",
+        1,
+        18.0,
+        19.0
+      ],
+      [
+        "FAMILY TRAVEL",
+        5,
+        18.0,
+        19.0
+      ],
+      [
+        "FAMILY TRIP",
+        1,
+        18.0,
+        19.0
+      ],
+      [
+        "GROUP CRUISER",
+        1,
+        20.0,
+        23.0
+      ],
+      [
+        "GROUP TRAVEL",
+        3,
+        21.33,
+        24.67
+      ]
+    ]
+  },
+  {
+    "num": 13,
+    "question": "Q13: Find drivers who own more than 1 vehicle (multi-vehicle owners like Kiran & Amrut).",
+    "sql": "SELECT d.driver_id, d.name, COUNT(v.vehicle_id) AS owned_vehicles\nFROM drivers d\nINNER JOIN vehicles v ON d.driver_id = v.driver_id\nGROUP BY d.driver_id, d.name\nHAVING COUNT(v.vehicle_id) > 1;",
+    "columns": [
+      "driver_id",
+      "name",
+      "owned_vehicles"
+    ],
+    "rows": [
+      [
+        "drv-1",
+        "Kiran Menasinakai",
+        3
+      ],
+      [
+        "drv-5",
+        "Amrut Mathapati",
+        3
+      ]
+    ]
+  },
+  {
+    "num": 14,
+    "question": "Q14: Group bookings by AC category ('AC' vs 'Non-AC') having at least 1 booking and show average fare.",
+    "sql": "SELECT ac_type, COUNT(*) AS trip_count, ROUND(AVG(total_amount), 2) AS avg_total_amount\nFROM bookings\nGROUP BY ac_type\nHAVING COUNT(*) >= 1;",
+    "columns": [
+      "ac_type",
+      "trip_count",
+      "avg_total_amount"
+    ],
+    "rows": [
+      [
+        "AC",
+        3,
+        3600.0
+      ],
+      [
+        "Non-AC",
+        2,
+        2800.0
+      ]
+    ]
+  },
+  {
+    "num": 15,
+    "question": "Q15: INNER JOIN \u2014 Display each vehicle with its owner driver's name, phone, and per-km rates.",
+    "sql": "SELECT v.vehicle_id, v.name, v.category, d.name AS driver_name, d.phone, v.non_ac_rate_per_km, v.ac_rate_per_km\nFROM vehicles v\nINNER JOIN drivers d ON v.driver_id = d.driver_id\nORDER BY v.vehicle_id;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "category",
+      "driver_name",
+      "phone",
+      "non_ac_rate_per_km",
+      "ac_rate_per_km"
+    ],
+    "rows": [
+      [
+        "vehicle1",
+        "Sri Sai Travels",
+        "FAMILY TRIP",
+        "Kiran Menasinakai",
+        "+919742488119",
+        18,
+        19
+      ],
+      [
+        "vehicle1-sedan",
+        "Toyota Etios Sedan",
+        "EXECUTIVE TRAVEL",
+        "Kiran Menasinakai",
+        "+919742488119",
+        18,
+        19
+      ],
+      [
+        "vehicle1-traveller",
+        "Force Tempo Traveller",
+        "GROUP TRAVEL",
+        "Kiran Menasinakai",
+        "+919742488119",
+        22,
+        25
+      ],
+      [
+        "vehicle2",
+        "Group Travel",
+        "GROUP TRAVEL",
+        "Krishna M Gollar",
+        "+917975742340",
+        22,
+        25
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        "FAMILY TRAVEL",
+        "Manjunath",
+        "+919743384151",
+        18,
+        19
+      ],
+      [
+        "vehicle4",
+        "Family Premium",
+        "FAMILY TRAVEL",
+        "Sannappa",
+        "+919148251883",
+        18,
+        19
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        "GROUP TRAVEL",
+        "Amrut Mathapati",
+        "+917411241589",
+        20,
+        24
+      ],
+      [
+        "vehicle5-cruiser",
+        "Force Trax Cruiser",
+        "GROUP CRUISER",
+        "Amrut Mathapati",
+        "+917411241589",
+        20,
+        23
+      ],
+      [
+        "vehicle5-sedan",
+        "Toyota Etios Sedan",
+        "FAMILY SEDAN",
+        "Amrut Mathapati",
+        "+917411241589",
+        18,
+        19
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        "FAMILY TRAVEL",
+        "Malatesh",
+        "+918050973863",
+        18,
+        19
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        "Sagar B Hosamani",
+        "+918722773931",
+        18,
+        19
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        "FAMILY TRAVEL",
+        "Kishan Pawar",
+        "+918722773932",
+        18,
+        19
+      ]
+    ]
+  },
+  {
+    "num": 16,
+    "question": "Q16: LEFT JOIN \u2014 Show every driver and how many bookings their vehicles have received (including 0).",
+    "sql": "SELECT d.driver_id, d.name AS driver_name, COUNT(b.booking_id) AS total_bookings\nFROM drivers d\nLEFT JOIN vehicles v ON d.driver_id = v.driver_id\nLEFT JOIN bookings b ON v.vehicle_id = b.vehicle_id\nGROUP BY d.driver_id, d.name\nORDER BY total_bookings DESC, d.driver_id ASC;",
+    "columns": [
+      "driver_id",
+      "driver_name",
+      "total_bookings"
+    ],
+    "rows": [
+      [
+        "drv-1",
+        "Kiran Menasinakai",
+        2
+      ],
+      [
+        "drv-2",
+        "Krishna M Gollar",
+        1
+      ],
+      [
+        "drv-4",
+        "Sannappa",
+        1
+      ],
+      [
+        "drv-5",
+        "Amrut Mathapati",
+        1
+      ],
+      [
+        "drv-3",
+        "Manjunath",
+        0
+      ],
+      [
+        "drv-6",
+        "Malatesh",
+        0
+      ],
+      [
+        "drv-7",
+        "Sagar B Hosamani",
+        0
+      ],
+      [
+        "drv-8",
+        "Kishan Pawar",
+        0
+      ]
+    ]
+  },
+  {
+    "num": 17,
+    "question": "Q17: 3-Way JOIN \u2014 Track bookings for a specific customer ('Mahesh Kalaburgi', '+919876543210') with vehicle & driver details.",
+    "sql": "SELECT b.booking_id, b.pickup_date, b.days, b.approx_km, b.ac_type, b.total_amount, b.status, v.name AS vehicle_name, d.name AS driver_name\nFROM bookings b\nINNER JOIN vehicles v ON b.vehicle_id = v.vehicle_id\nINNER JOIN drivers d ON v.driver_id = d.driver_id\nWHERE b.customer_name = 'Mahesh Kalaburgi' AND b.customer_phone = '+919876543210';",
+    "columns": [
+      "booking_id",
+      "pickup_date",
+      "days",
+      "approx_km",
+      "ac_type",
+      "total_amount",
+      "status",
+      "vehicle_name",
+      "driver_name"
+    ],
+    "rows": [
+      [
+        "UD-1001",
+        "2026-12-22",
+        2,
+        120,
+        "AC",
+        2980,
+        "accepted",
+        "Sri Sai Travels",
+        "Kiran Menasinakai"
+      ]
+    ]
+  },
+  {
+    "num": 18,
+    "question": "Q18: Scalar Subquery \u2014 Find vehicles whose AC rate per km is above the fleet average.",
+    "sql": "SELECT vehicle_id, name, capacity, ac_rate_per_km\nFROM vehicles\nWHERE ac_rate_per_km > (SELECT AVG(ac_rate_per_km) FROM vehicles)\nORDER BY ac_rate_per_km DESC;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "capacity",
+      "ac_rate_per_km"
+    ],
+    "rows": [
+      [
+        "vehicle2",
+        "Group Travel",
+        13,
+        25
+      ],
+      [
+        "vehicle1-traveller",
+        "Force Tempo Traveller",
+        13,
+        25
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        12,
+        24
+      ],
+      [
+        "vehicle5-cruiser",
+        "Force Trax Cruiser",
+        12,
+        23
+      ]
+    ]
+  },
+  {
+    "num": 19,
+    "question": "Q19: IN Subquery \u2014 Find drivers who have at least one 'accepted' booking.",
+    "sql": "SELECT driver_id, name, phone\nFROM drivers\nWHERE driver_id IN (\n    SELECT v.driver_id\n    FROM vehicles v\n    INNER JOIN bookings b ON v.vehicle_id = b.vehicle_id\n    WHERE b.status = 'accepted'\n);",
+    "columns": [
+      "driver_id",
+      "name",
+      "phone"
+    ],
+    "rows": [
+      [
+        "drv-1",
+        "Kiran Menasinakai",
+        "+919742488119"
+      ],
+      [
+        "drv-2",
+        "Krishna M Gollar",
+        "+917975742340"
+      ]
+    ]
+  },
+  {
+    "num": 20,
+    "question": "Q20: Correlated Subquery (NOT EXISTS) \u2014 Find vehicles that currently have zero bookings.",
+    "sql": "SELECT v.vehicle_id, v.name, v.category\nFROM vehicles v\nWHERE NOT EXISTS (\n    SELECT 1\n    FROM bookings b\n    WHERE b.vehicle_id = v.vehicle_id\n)\nORDER BY v.vehicle_id;",
+    "columns": [
+      "vehicle_id",
+      "name",
+      "category"
+    ],
+    "rows": [
+      [
+        "vehicle1-traveller",
+        "Force Tempo Traveller",
+        "GROUP TRAVEL"
+      ],
+      [
+        "vehicle3",
+        "Family Travel",
+        "FAMILY TRAVEL"
+      ],
+      [
+        "vehicle5",
+        "Group Explorer",
+        "GROUP TRAVEL"
+      ],
+      [
+        "vehicle5-sedan",
+        "Toyota Etios Sedan",
+        "FAMILY SEDAN"
+      ],
+      [
+        "vehicle6",
+        "Swift dzire",
+        "FAMILY TRAVEL"
+      ],
+      [
+        "vehicle7",
+        "Sedan Aura",
+        "FAMILY TRAVEL"
+      ],
+      [
+        "vehicle8",
+        "Sedan Aura",
+        "FAMILY TRAVEL"
+      ]
+    ]
+  }
+]

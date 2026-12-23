@@ -1,0 +1,37 @@
+<svg viewBox="0 0 780 285" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="a3" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e293b"/></marker></defs>
+  <rect width="780" height="285" fill="#fff"/>
+  <rect x="25" y="15" width="120" height="32" rx="4" fill="#e2e8f0" stroke="#1e293b"/>
+  <text x="85" y="35" text-anchor="middle" font-size="10.5" font-weight="bold">Passenger (:5000)</text>
+  <line x1="85" y1="47" x2="85" y2="265" stroke="#94a3b8" stroke-dasharray="4,4"/>
+
+  <rect x="215" y="15" width="125" height="32" rx="4" fill="#e2e8f0" stroke="#1e293b"/>
+  <text x="277" y="35" text-anchor="middle" font-size="10.5" font-weight="bold">DataStore / DB</text>
+  <line x1="277" y1="47" x2="277" y2="265" stroke="#94a3b8" stroke-dasharray="4,4"/>
+
+  <rect x="415" y="15" width="135" height="32" rx="4" fill="#fef3c7" stroke="#b45309"/>
+  <text x="482" y="35" text-anchor="middle" font-size="10.5" font-weight="bold">Driver Portal (:5003)</text>
+  <line x1="482" y1="47" x2="482" y2="265" stroke="#94a3b8" stroke-dasharray="4,4"/>
+
+  <rect x="620" y="15" width="135" height="32" rx="4" fill="#eff6ff" stroke="#1d4ed8"/>
+  <text x="687" y="35" text-anchor="middle" font-size="10.5" font-weight="bold">Track Portal (:5002)</text>
+  <line x1="687" y1="47" x2="687" y2="265" stroke="#94a3b8" stroke-dasharray="4,4"/>
+
+  <line x1="85" y1="75" x2="277" y2="75" stroke="#1e293b" stroke-width="1.4" marker-end="url(#a3)"/>
+  <text x="181" y="69" text-anchor="middle" font-size="9.5">1. POST /api/bookings (Km, AC, Option)</text>
+
+  <line x1="277" y1="106" x2="85" y2="106" stroke="#475569" stroke-dasharray="4,3" marker-end="url(#a3)"/>
+  <text x="181" y="100" text-anchor="middle" font-size="9.5">2. 201 Created (Ref UD-..., 48h expiry)</text>
+
+  <line x1="482" y1="140" x2="277" y2="140" stroke="#b45309" stroke-width="1.4" marker-end="url(#a3)"/>
+  <text x="380" y="134" text-anchor="middle" font-size="9.5">3. GET /api/drivers/me/bookings (Owner Only)</text>
+
+  <line x1="482" y1="175" x2="277" y2="175" stroke="#15803d" stroke-width="1.4" marker-end="url(#a3)"/>
+  <text x="380" y="169" text-anchor="middle" font-size="9.5">4. PATCH decision: accepted / rejected</text>
+
+  <line x1="687" y1="212" x2="277" y2="212" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#a3)"/>
+  <text x="482" y="206" text-anchor="middle" font-size="9.5">5. POST /api/track (Name + +91 10-digit Phone)</text>
+
+  <line x1="277" y1="246" x2="687" y2="246" stroke="#475569" stroke-dasharray="4,3" marker-end="url(#a3)"/>
+  <text x="482" y="240" text-anchor="middle" font-size="9.5">6. Live Status + Fare Breakdown</text>
+</svg>

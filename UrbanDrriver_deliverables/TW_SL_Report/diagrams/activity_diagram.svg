@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 225" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e293b"/></marker></defs>
+  <rect width="800" height="225" fill="#fff"/>
+  <circle cx="25" cy="90" r="9" fill="#0f172a"/>
+  <line x1="34" y1="90" x2="62" y2="90" stroke="#1e293b" marker-end="url(#a1)"/>
+  <rect x="62" y="68" width="105" height="44" rx="8" fill="#e2e8f0" stroke="#1e293b"/>
+  <text x="114" y="87" text-anchor="middle" font-size="10">Passenger Books</text>
+  <text x="114" y="102" text-anchor="middle" font-size="9.5">Km+AC+Option (:5000)</text>
+  <line x1="167" y1="90" x2="198" y2="90" stroke="#1e293b" marker-end="url(#a1)"/>
+  <rect x="198" y="68" width="115" height="44" rx="8" fill="#e2e8f0" stroke="#1e293b"/>
+  <text x="255" y="87" text-anchor="middle" font-size="10">Route to Owner</text>
+  <text x="255" y="102" text-anchor="middle" font-size="9.5">Start 48h Timer</text>
+  <line x1="313" y1="90" x2="345" y2="90" stroke="#1e293b" marker-end="url(#a1)"/>
+
+  <polygon points="392,58 438,90 392,122 345,90" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="392" y="87" text-anchor="middle" font-size="9.5" font-weight="bold">Driver</text>
+  <text x="392" y="99" text-anchor="middle" font-size="9.5" font-weight="bold">&lt; 48h?</text>
+
+  <!-- Expired path -->
+  <line x1="392" y1="122" x2="392" y2="165" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#a1)"/>
+  <text x="435" y="146" font-size="9.5" fill="#b91c1c">No (48h expired)</text>
+  <rect x="330" y="165" width="125" height="38" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="392" y="188" text-anchor="middle" font-size="10">Auto-Rejected</text>
+
+  <!-- Driver responds path -->
+  <line x1="438" y1="90" x2="478" y2="90" stroke="#15803d" stroke-width="1.5" marker-end="url(#a1)"/>
+  <text x="458" y="82" text-anchor="middle" font-size="9.5" fill="#15803d">Yes</text>
+  <rect x="478" y="68" width="115" height="44" rx="8" fill="#dcfce7" stroke="#15803d"/>
+  <text x="535" y="87" text-anchor="middle" font-size="10">Driver (:5003)</text>
+  <text x="535" y="102" text-anchor="middle" font-size="9.5">Accept / Reject</text>
+  <line x1="593" y1="90" x2="625" y2="90" stroke="#1e293b" marker-end="url(#a1)"/>
+
+  <rect x="625" y="68" width="125" height="44" rx="8" fill="#eff6ff" stroke="#1d4ed8"/>
+  <text x="687" y="87" text-anchor="middle" font-size="10">Track Status (:5002)</text>
+  <text x="687" y="102" text-anchor="middle" font-size="9.5">Name + +91 Phone</text>
+  <line x1="750" y1="90" x2="772" y2="90" stroke="#1e293b"/>
+  <circle cx="780" cy="90" r="8" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="780" cy="90" r="4" fill="#0f172a"/>
+</svg>

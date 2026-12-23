@@ -1,0 +1,32 @@
+<svg viewBox="0 0 800 245" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e293b"/></marker></defs>
+  <rect width="800" height="245" fill="#fff"/>
+  <rect x="20" y="15" width="235" height="215" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="137" y="38" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">4 Isolated Port Interfaces</text>
+  <text x="137" y="64" text-anchor="middle" font-size="10.5">:5000 — Showcase &amp; Book Vehicle</text>
+  <text x="137" y="92" text-anchor="middle" font-size="10.5">:5002 — Track Booking (Name + +91)</text>
+  <text x="137" y="120" text-anchor="middle" font-size="10.5">:5003 — Driver Login &amp; Fleet CRUD</text>
+  <text x="137" y="148" text-anchor="middle" font-size="10.5">:5001 — Admin DB (Basic Auth)</text>
+  <text x="137" y="190" text-anchor="middle" font-size="9.5" fill="#475569">HTML5, CSS3, Canvas JS, React 19</text>
+
+  <line x1="255" y1="120" x2="310" y2="120" stroke="#1e293b" stroke-width="1.6" marker-end="url(#a4)"/>
+  <text x="282" y="110" text-anchor="middle" font-size="9.5">REST</text>
+
+  <rect x="310" y="15" width="225" height="215" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="422" y="38" text-anchor="middle" font-size="12" font-weight="bold" fill="#854d0e">TypeScript Express Core</text>
+  <text x="422" y="68" text-anchor="middle" font-size="10.5">HMAC Token Auth (Drivers)</text>
+  <text x="422" y="94" text-anchor="middle" font-size="10.5">Photo Upload (/images/uploads)</text>
+  <text x="422" y="120" text-anchor="middle" font-size="10.5">Km + AC/Non-AC Fare Engine</text>
+  <text x="422" y="146" text-anchor="middle" font-size="10.5">48-Hour Auto-Reject Scheduler</text>
+  <text x="422" y="190" text-anchor="middle" font-size="9.5" fill="#475569">Node.js v26 + TypeScript (strict)</text>
+
+  <line x1="535" y1="120" x2="590" y2="120" stroke="#1e293b" stroke-width="1.6" marker-end="url(#a4)"/>
+  <text x="562" y="110" text-anchor="middle" font-size="9.5">ODM</text>
+
+  <rect x="590" y="15" width="190" height="215" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+  <text x="685" y="38" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Unified Data Tier</text>
+  <text x="685" y="80" text-anchor="middle" font-size="10.5">MongoDB (Mongoose)</text>
+  <text x="685" y="106" text-anchor="middle" font-size="10.5">Driver / Vehicle / Booking</text>
+  <text x="685" y="140" text-anchor="middle" font-size="10">Local JSON Fallback</text>
+  <text x="685" y="160" text-anchor="middle" font-size="9.5" fill="#475569">(server/data-store/*.json)</text>
+</svg>

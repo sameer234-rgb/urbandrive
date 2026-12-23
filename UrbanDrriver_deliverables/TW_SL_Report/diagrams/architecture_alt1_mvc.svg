@@ -1,0 +1,16 @@
+<svg viewBox="0 0 760 140" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs><marker id="a5" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e293b"/></marker></defs>
+  <rect width="760" height="140" fill="#fff"/>
+  <rect x="30" y="30" width="150" height="75" rx="6" fill="#f1f5f9" stroke="#475569"/>
+  <text x="105" y="65" text-anchor="middle" font-size="11" font-weight="bold">Browser</text>
+  <text x="105" y="82" text-anchor="middle" font-size="9.5">Single Port HTML</text>
+  <line x1="180" y1="68" x2="255" y2="68" stroke="#1e293b" marker-end="url(#a5)"/>
+  <rect x="255" y="20" width="230" height="95" rx="6" fill="#fef3c7" stroke="#b45309"/>
+  <text x="370" y="48" text-anchor="middle" font-size="11" font-weight="bold">Monolithic Express MVC</text>
+  <text x="370" y="68" text-anchor="middle" font-size="10">Controllers + EJS Templates</text>
+  <text x="370" y="86" text-anchor="middle" font-size="9.5">(No Port Separation / Tight Coupling)</text>
+  <line x1="485" y1="68" x2="560" y2="68" stroke="#1e293b" marker-end="url(#a5)"/>
+  <rect x="560" y="30" width="165" height="75" rx="6" fill="#dcfce7" stroke="#15803d"/>
+  <text x="642" y="65" text-anchor="middle" font-size="11" font-weight="bold">Database</text>
+  <text x="642" y="82" text-anchor="middle" font-size="9.5">MongoDB / SQL</text>
+</svg>

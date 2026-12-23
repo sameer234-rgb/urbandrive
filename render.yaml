@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: urbandrive
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: SINGLE_PORT
+        value: "true"
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        value: urbandrive2026
