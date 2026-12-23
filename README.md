@@ -27,13 +27,14 @@ The application supports **both** a **4-port local architecture** (for local SE-
 
 ## 2. Deployment & Portfolio Links
 
-- **Live Application URL:** `<ADD_YOUR_DEPLOYED_URL_HERE>` *(e.g., `https://urbandrive.onrender.com`)*
-  - Homepage: `<DEPLOYED_URL>/`
-  - Book Vehicle: `<DEPLOYED_URL>/app/`
-  - Track Booking: `<DEPLOYED_URL>/track`
-  - Driver Login & Portal: `<DEPLOYED_URL>/driver`
-  - Admin DB Console: `<DEPLOYED_URL>/admin/`
-- **Lab Portfolio Documentation:** [docs/PORTFOLIO.md](docs/PORTFOLIO.md)
+- **Live Application URL:** https://urbandrive-fxi7.onrender.com
+  - Homepage: https://urbandrive-fxi7.onrender.com/
+  - Book Vehicle: https://urbandrive-fxi7.onrender.com/app/
+  - Track Booking: https://urbandrive-fxi7.onrender.com/track
+  - Driver Login & Portal: https://urbandrive-fxi7.onrender.com/driver
+  - Admin DB Console: https://urbandrive-fxi7.onrender.com/admin/
+- **GitHub Repository:** https://github.com/sameer234-rgb/urbandrive
+- **Lab Portfolio Documentation:** [docs/PORTFOLIO.md](https://github.com/sameer234-rgb/urbandrive/blob/main/docs/PORTFOLIO.md)
 - **Deliverables & Reports:**
   - [Database Design Report (PDF)](UrbanDrriver_deliverables/Database_Documentation/Database_Design_Report.pdf)
   - [TW & SL Report (PDF)](UrbanDrriver_deliverables/TW_SL_Report/UrbanDrive_TW_SL_Report.pdf)
